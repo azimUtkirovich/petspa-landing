@@ -1,0 +1,38 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  -webkit-font-smoothing: antialiased;
+  -noz-osx-font-smoothing: grayscale;
+  font-style: normal;
+  font-weight: 400;
+
+  background-color: #f8f7f5;
+}
+
+.container {
+  margin: 0 auto;
+  max-width: 1780px;
+  width: 100%;
+  padding: 0 30px;
+}
+
+.container--medium {
+  max-width: 1532px;
+}
+
+.container--small {
+}
+
+.montserrat-font {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+}
+
+.nunito-font {
+  font-family: "Nunito", sans-serif;
+  font-optical-sizing: auto;
+}

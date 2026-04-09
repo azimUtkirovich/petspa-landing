@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pet SPA</title>
+    <link rel="stylesheet" href="./css/main.css" />
+    <link rel="stylesheet" href="./js/swiper/swiper-bundle.min.css" />
+
+    <link rel="icon" type="image/x-icon" href="./img/favicon/favicon.png" />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="./img/favicon/apple-touch-icon.png"
+    />
+  </head>
+
+  <body>
+    <nav class="nav nav--mobile-open">
+      <div class="container">
+        <div class="nav__row">
+          <div class="nav__list">
+            <ul class="nav-list">
+              <li class="nav-list__item">
+                <a href="" class="nav-list__link">Home</a>
+              </li>
+              <li class="nav-list__item">
+                <a href="" class="nav-list__link">About</a>
+              </li>
+              <li class="nav-list__item">
+                <a href="" class="nav-list__link">Services</a>
+              </li>
+              <li class="nav-list__item">
+                <a href="" class="nav-list__link">Contact</a>
+              </li>
+            </ul>
+          </div>
+          <div class="nav__logo">
+            <img src="./img/logo.svg" alt="logo" />
+          </div>
+          <div class="nav__btn">
+            <a href="#" class="button">BOOK</a>
+          </div>
+          <div class="nav__mobile-btn">
+            <button class="mobile-nav-btn" id="mobile-nav-btn" type="button">
+              <img src="./img/svg/mobile-nav-btn-closed.svg" alt="#" />
+            </button>
+          </div>
+        </div>
+
+        <!-- mobile nav -->
+
+        <div class="nav__mobile" id="mobile-nav-panel">
+          <ul class="nav-mobile--list">
+            <li class="nav-mobile-list__item">
+              <a href="#" class="nav-mobile-list__link">Home</a>
+              <a href="#" class="nav-mobile-list__link">About</a>
+              <a href="#" class="nav-mobile-list__link">Services</a>
+              <a href="#" class="nav-mobile-list__link">Contact</a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </nav>
+
+    <header class="header">
+      <div class="container">
+        <div class="header__grid">
+          <div class="header__round-text">
+            <picture>
+              <source
+                media="(max-width: 767px)"
+                srcset="
+                  ./img/header/mobile/round-text.png    1x,
+                  ./img/header/mobile/round-text@2x.png 2x
+                "
+              />
+              <source
+                media="(max-width: 1199px)"
+                srcset="
+                  ./img/header/tablet/round-text.png    1x,
+                  ./img/header/tablet/round-text@2x.png 2x
+                "
+              />
+              <img
+                src="./img/header/desktop/round-text.png"
+                srcset="./img/header/desktop/round-text@2x.png 2x"
+                alt="img"
+              />
+            </picture>
+          </div>
+
+          <!-- Left col -->
+          <div class="header__col">
+            <div class="header__col-text">Scroll to discover</div>
+          </div>
+
+          <!-- Content -->
+          <div class="header__content">
+            <div class="header-img-wrapper">
+              <div class="header-img">
+                <div class="header-title header-titlle--img">
+                  Woof! <br />Doggie Wash
+                </div>
+                <picture>
+                  <source
+                    media="(max-width: 767px)"
+                    srcset="
+                      ./img/header/mobile/main-img.jpg    1x,
+                      ./img/header/mobile/main-img@2x.jpg 2x
+                    "
+                  />
+                  <img
+                    src="./img/header/desktop/main-img.jpg"
+                    srcset="./img/header/desktop/main-img@2x.jpg 2x"
+                    alt="img"
+                  />
+                </picture>
+              </div>
+              <h1 class="header-title header-title--black">
+                Woof! <br />Doggie Wash
+              </h1>
+            </div>
+
+            <div class="header__text">
+              <p>
+                Give your pet the care they deserve. Our pet spa offers gentle
+                grooming, relaxing baths, and professional treatments designed
+                to keep your furry friend healthy, happy, and looking their
+                best.
+              </p>
+            </div>
+          </div>
+
+          <!-- Right col -->
+          <div class="header__col">
+            <div class="header__col-text header__col-text--right">
+              Scroll to discover
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section section-treat">
+        <div class="container container--medium">
+          <div class="section-treat__grid">
+            <div class="section-treat__col">
+              <div class="content-block">
+                <div class="content-block__title">
+                  <h2 class="title">We treat your pet as a family member</h2>
+                </div>
+                <div class="content-block__text">
+                  <p>
+                    Your pet deserves love, patience, and the highest level of
+                    care. Our team treats every furry guest like part of the
+                    family, ensuring a safe, gentle, and stress-free grooming
+                    experience.
+                  </p>
+                </div>
+                <div class="content-block__btn">
+                  <a href="#" class="button">Discover</a>
+                </div>
+              </div>
+            </div>
+            <div class="section-treat__col">
+              <div class="round-figure-deco">
+                <img
+                  src="./img/content/treat.jpg"
+                  srcset="./img/content/treat@2x.jpg 2x"
+                  alt="img"
+                  class="round-figure-deco__img"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-service">
+        <div class="container container--small">
+          <div class="section-service__content">
+            <div class="service-block">
+              <div class="service-block__wrapper">
+                <img
+                  src="./img/services/cat-01.svg"
+                  alt="img"
+                  class="service-block__img"
+                />
+              </div>
+              <h3 class="service-block__title">Pawdicure</h3>
+            </div>
+            <div class="service-block">
+              <div class="service-block__wrapper">
+                <img
+                  src="./img/services/cat-02.svg"
+                  alt="img"
+                  class="service-block__img"
+                />
+              </div>
+              <h3 class="service-block__title">Spa Baths</h3>
+            </div>
+            <div class="service-block">
+              <div class="service-block__wrapper">
+                <img
+                  src="./img/services/cat-03.svg"
+                  alt="img"
+                  class="service-block__img"
+                />
+              </div>
+              <h3 class="service-block__title">Haircut of Choice</h3>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <picture>
+            <source
+              media="(max-width: 767px)"
+              srcset="
+                ./img/panes/01/mobile.jpg    1x,
+                ./img/panes/01/mobile@2x.jpg 2x
+              "
+            />
+            <source
+              media="(max-width: 1199px)"
+              srcset="
+                ./img/panes/01/tablet.jpg    1x,
+                ./img/panes/01/tablet@2x.jpg 2x
+              "
+            />
+            <img
+              src="./img/panes/01/desktop.jpg"
+              srcset="./img/panes/01/desktop@2x.jpg 2x"
+              alt="img"
+            />
+          </picture>
+        </div>
+      </section>
+
+      <section class="section section-care">
+        <div class="container container--medium">
+          <div class="section-care__grid">
+            <div class="section-care__content">
+              <div class="content-block">
+                <div class="content-block__title">
+                  <h2 class="title">Qualified personal care for all breeds</h2>
+                </div>
+                <div class="content-block__text">
+                  <p>
+                    We believe pets are family. That’s why we provide attentive
+                    care, gentle handling, and a comfortable environment where
+                    your pet can relax and feel at home.
+                  </p>
+                </div>
+                <div class="content-block__btn">
+                  <a href="#" class="button">Discover</a>
+                </div>
+              </div>
+            </div>
+            <div class="section-care__list">
+              <div class="paw-list">
+                <div class="paw-list__title">All full grooms include</div>
+                <ul class="paw-list__list">
+                  <li>A Warm Massage Jet Wash</li>
+                  <li>Fluff Dry</li>
+                  <li>Nails Trimmed</li>
+                  <li>Paw Pads Shaved</li>
+                  <li>Ear Cleaning</li>
+                  <li>Haircut of Choice</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <picture>
+            <source
+              media="(max-width: 767px)"
+              srcset="
+                ./img/panes/02/mobile.jpg    1x,
+                ./img/panes/02/mobile@2x.jpg 2x
+              "
+            />
+            <source
+              media="(max-width: 1199px)"
+              srcset="
+                ./img/panes/02/tablet.jpg    1x,
+                ./img/panes/02/tablet@2x.jpg 2x
+              "
+            />
+            <img
+              src="./img/panes/02/desktop.jpg"
+              srcset="./img/panes/02/desktop@2x.jpg 2x"
+              alt="img"
+            />
+          </picture>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <!-- Slider main container -->
+          <div class="swiper">
+            <!-- Additional required wrapper -->
+            <div class="swiper-wrapper">
+              <!-- Slides -->
+              <div class="swiper-slide slide-item">
+                <div class="slide-item__img-wrapper">
+                  <img src="./img/slider/slider-img.svg" alt="img" />
+                </div>
+                <div class="slide-item__text">
+                  <p>
+                    “Absolutely wonderful service! My dog came back looking
+                    amazing and seemed so relaxed. The staff truly care about
+                    the pets they work with. I’ve never seen my cat this calm
+                    after grooming. The team is patient, professional, and
+                    clearly loves animals. Highly recommended!”
+                  </p>
+                </div>
+                <div class="slide-item__name">Quisque mattis</div>
+              </div>
+              <div class="swiper-slide slide-item">
+                <div class="slide-item__img-wrapper">
+                  <img src="./img/slider/slider-img.svg" alt="img" />
+                </div>
+                <div class="slide-item__text">
+                  <p>
+                    “Absolutely wonderful service! My dog came back looking
+                    amazing and seemed so relaxed. The staff truly care about
+                    the pets they work with. I’ve never seen my cat this calm
+                    after grooming. The team is patient, professional, and
+                    clearly loves animals. Highly recommended!”
+                  </p>
+                </div>
+                <div class="slide-item__name">Quisque mattis</div>
+              </div>
+              <div class="swiper-slide slide-item">
+                <div class="slide-item__img-wrapper">
+                  <img src="./img/slider/slider-img.svg" alt="img" />
+                </div>
+                <div class="slide-item__text">
+                  <p>
+                    “Absolutely wonderful service! My dog came back looking
+                    amazing and seemed so relaxed. The staff truly care about
+                    the pets they work with. I’ve never seen my cat this calm
+                    after grooming. The team is patient, professional, and
+                    clearly loves animals. Highly recommended!”
+                  </p>
+                </div>
+                <div class="slide-item__name">Quisque mattis</div>
+              </div>
+
+              ...
+            </div>
+            <!-- If we need pagination -->
+            <div class="swiper-pagination"></div>
+
+            <!-- If we need navigation buttons -->
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <picture>
+            <source
+              media="(max-width: 767px)"
+              srcset="
+                ./img/panes/03/mobile.jpg    1x,
+                ./img/panes/03/mobile@2x.jpg 2x
+              "
+            />
+            <source
+              media="(max-width: 1199px)"
+              srcset="
+                ./img/panes/03/tablet.jpg    1x,
+                ./img/panes/03/tablet@2x.jpg 2x
+              "
+            />
+            <img
+              src="./img/panes/03/desktop.jpg"
+              srcset="./img/panes/03/desktop@2x.jpg 2x"
+              alt="img"
+            />
+          </picture>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__content">
+          <div class="footer__logo">
+            <img src="./img/footer/footer-logo.svg" alt="logo" />
+          </div>
+          <div class="footer__nav-wrapper">
+            <nav class="footer-nav">
+              <h3 class="footer-nav__title">Menu</h3>
+              <ul class="footer-nav__list">
+                <li><a href="">Home</a></li>
+                <li><a href="">About</a></li>
+                <li><a href="">Services</a></li>
+                <li><a href="">Contact</a></li>
+              </ul>
+            </nav>
+
+            <div class="footer-nav">
+              <h3 class="footer-nav__title">Contact</h3>
+              <ul class="footer-nav__list">
+                <li>Pawfections@contact.com</li>
+                <li>+012-345-6789</li>
+                <li>9889 Lorem Ipsum street, Pellentesque, CA, USA</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <!-- footer content -->
+        <div class="footer__copyright">
+          <div class="footer__copyright-text">Copyright Dotcreativemarket</div>
+          <ul class="footer__copyright-list">
+            <li><a href="">Terms of Use</a></li>
+            <li><a href="">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./js/swiper/swiper-bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
